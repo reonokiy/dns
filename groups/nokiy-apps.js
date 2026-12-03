@@ -1,5 +1,6 @@
 var NOKIY_APP_RECORDS = [
   CNAME("backup", "backup-nokiy-net.fly.storage.tigris.dev."),
+  CNAME("cove", "reonokiy.github.io."),
   CNAME("demo.cvpage", "reonokiy.github.io."),
   CNAME("elk", "949e3763b88b2f0b.vercel-dns-017.com."),
   CNAME("file.git", "git-nokiy-net.fly.storage.tigris.dev."),
